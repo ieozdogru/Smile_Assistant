@@ -8,7 +8,7 @@ except ImportError:
     mp = None
 
 class FaceMeshDetector:
-    def __init__(self, static_image_mode=False, max_num_faces=1, min_detection_confidence=0.5, min_tracking_confidence=0.5):
+    def __init__(self, static_image_mode=False, max_num_faces=3, min_detection_confidence=0.5, min_tracking_confidence=0.5):
         if not MEDIAPIPE_AVAILABLE:
             raise ImportError("MediaPipe is not installed. Please install it (requires Python 3.10 or 3.11).")
             
